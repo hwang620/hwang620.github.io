@@ -112,12 +112,12 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
   Research Interests
 </h2>
 
-**My research goal is to make efficient and dependable computing accessible wherever it is needed, from AI infrastructure to resource-constrained devices.** I am interested in rethinking the interplay between computation, data movement, and communication through hardware-software co-design. My current interests span memory-centric architectures for large language model inference and low-power systems for the Internet of Things (IoT). In particular, my work on wireless systems explores new designs for LPWAN uplinks and ultra-low-power LoRa reception (see [Odin](#pub-odin) and [Sisyphus](#pub-sisyphus)). Beyond connectivity, I investigate how energy-constrained devices can compute reliably and securely, from hardware-based energy admission (see [Hades](#pub-hades)) to trustworthy operation in tiny IoT systems (see [PAuth](#pub-pauth)).
+**My research explores how embracing the analog/mixed-signal and physical nature of hardware—rather than abstracting it away—unlocks smaller footprint, lower power, and stronger dependability from AI infrastructure to the extreme edge.** Through cross-layer hardware-software co-design, I rethink computation, data movement, and communication across memory-centric LLM inference and low-power IoT systems. On the edge, my work spans LPWAN uplinks and ultra-low-power LoRa reception ([Odin](#pub-odin), [Sisyphus](#pub-sisyphus)), alongside reliable and secure execution, from hardware-based energy admission ([Hades](#pub-hades)) to trustworthy tiny IoT operation ([PAuth](#pub-pauth)).
 
 **Research Keywords**
 
-- **AI Infrastructure** *(current exploration)*: LLM inference and serving, hardware-software co-design, 3D-stacked memory, near-memory computing, hybrid digital-analog computing
-- **Low-Power IoT** *(past and ongoing research)*: LPWAN, LoRa, backscatter, battery-free devices, intermittent computing, trustworthy computing, wireless and RFIC
+- **AI Infrastructure** *(current exploration)*: hybrid analog-digital computing, 3D-stacked memory, near-memory computing, LLM inference
+- **Low-Power IoT** *(past & ongoing)*: LPWAN, battery-free, intermittent computing, radio design, RFIC
 
 {% include_relative _includes/honors.md %} 
 
