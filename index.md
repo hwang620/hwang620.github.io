@@ -112,12 +112,12 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
   Research Interests
 </h2>
 
-**My research explores how embracing the analog/mixed-signal and physical nature of hardware—rather than abstracting it away—unlocks smaller footprint, lower power, and stronger dependability from AI infrastructure to the extreme edge.** Through cross-layer hardware-software co-design, I rethink computation, data movement, and communication across memory-centric LLM inference and low-power IoT systems. On the edge, my work spans LPWAN uplinks and ultra-low-power LoRa reception ([Odin](#pub-odin), [Sisyphus](#pub-sisyphus)), alongside reliable and secure execution, from hardware-based energy admission ([Hades](#pub-hades)) to trustworthy tiny IoT operation ([PAuth](#pub-pauth)).
+**As intelligent computing grows rapidly, building truly efficient systems calls for tighter hardware-software co-design.** My research explores the natural connection between how hardware behaves and what intelligent workloads actually need. By working with the analog and approximate properties of hardware, we can build systems that are smaller, faster, and far more power-efficient. This perspective runs through my work across sensing, computing, and communication, from ultra-low-power wireless systems ([Odin](#pub-odin), [Sisyphus](#pub-sisyphus)) to reliable computing under tight energy budgets ([Hades](#pub-hades)) and trustworthy tiny IoT ([PAuth](#pub-pauth)).
 
 **Research Keywords**
 
-- **AI Infrastructure** *(current exploration)*: hybrid analog-digital computing, 3D-stacked memory, near-memory computing, LLM inference
-- **Low-Power IoT** *(past & ongoing)*: LPWAN, battery-free, intermittent computing, radio design, RFIC
+- **Current Focus**: near-sensor edge vision, near-memory LLM inference, 3D-stacked memory, hybrid analog-digital computing
+- **Past & Ongoing**: LPWAN & backscatter, battery-free intermittent computing, trustworthy IoT, RFIC
 
 {% include_relative _includes/honors.md %} 
 
