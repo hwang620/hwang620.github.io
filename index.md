@@ -74,14 +74,14 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
   News
 </h2>
 <ul id="news-list" class="news-list">
-  <li><strong><font color="3A5FCD" face="Georgia">[Nov. 2026]</font></strong> Our paper <strong><em>'Odin'</em></strong> on a distinct design point for uplink communication in LPWANs has been accepted to <strong>MobiCom '27 (acceptance rate: 11.5%)</strong>.</li>
+  <li><strong><font color="3A5FCD" face="Georgia">[Nov. 2026]</font></strong> Our paper <strong><em>'Odin'</em></strong> is accepted by <strong>MobiCom '27 (acceptance rate: 11.5%)</strong>.</li>
   <li><strong><font color="3A5FCD" face="Georgia">[Oct. 2026]</font></strong> Selected for <strong>CAST Young Science and Technology Talent Cultivation Program - Doctoral Student Special Plan</strong> (中国科协青年科技人才培育工程博士生专项计划) !</li>
-  <li><strong><font color="3A5FCD" face="Georgia">[Jul. 2026]</font></strong> Our paper <strong><em>'Hades'</em></strong> on runtime-free energy admission has been accepted to <strong>MICRO '26</strong>.</li>
-  <li><strong><font color="3A5FCD" face="Georgia">[Oct. 2025]</font></strong> Our paper <strong><em>'μMan'</em></strong> on device-agnostic energy management for battery-free IoT has been accepted to <strong>SenSys '26</strong>.</li>
-  <li><strong><font color="3A5FCD" face="Georgia">[Apr. 2025]</font></strong> Our paper <strong><em>'LEGO+'</em></strong> on comprehensive redundancy removal for IoT sensing systems has been accepted to <strong>MobiSys '25</strong>.</li>
+  <li><strong><font color="3A5FCD" face="Georgia">[Jul. 2026]</font></strong> Our paper <strong><em>'Hades'</em></strong> is accepted by <strong>MICRO '26</strong>.</li>
+  <li><strong><font color="3A5FCD" face="Georgia">[Oct. 2025]</font></strong> Our paper <strong><em>'μMan'</em></strong> is accepted by <strong>SenSys '26</strong>.</li>
+  <li><strong><font color="3A5FCD" face="Georgia">[Apr. 2025]</font></strong> Our paper <strong><em>'LEGO+'</em></strong> is accepted by <strong>MobiSys '25</strong>.</li>
   <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Nov. 2024]</font></strong> 🎉 Our paper <strong><em>'RFBus'</em></strong> won the <a href="https://sensys.acm.org/2024/award/">BEST PAPER AWARD</a> at <strong>SenSys '24</strong>! (1 out of 313 submissions).</li>
-  <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Sep. 2024]</font></strong> Our paper <strong><em>'RFBus'</em></strong> introducing a low-cost IoT system architecture has been accepted to <strong>SenSys '24</strong>.</li>
-  <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Aug. 2024]</font></strong> Our paper <strong><em>'Sisyphus'</em></strong> on low-power LoRa receivers has been accepted to <strong>MobiCom '24</strong>.</li>
+  <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Sep. 2024]</font></strong> Our paper <strong><em>'RFBus'</em></strong> is accepted by <strong>SenSys '24</strong>.</li>
+  <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Aug. 2024]</font></strong> Our paper <strong><em>'Sisyphus'</em></strong> is accepted by <strong>MobiCom '24</strong>.</li>
   <li class="news-extra"><strong><font color="3A5FCD" face="Georgia">[Aug. 2024]</font></strong> Website is Live.</li>
 </ul>
 
