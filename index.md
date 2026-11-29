@@ -112,7 +112,7 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
   Research Interests
 </h2>
 
-**As intelligent computing grows rapidly, building truly efficient systems calls for tighter hardware-software co-design.** My research explores the natural connection between how hardware behaves and what intelligent workloads actually need. By working with the analog and approximate properties of hardware, we can build systems that are smaller, faster, and far more power-efficient. This perspective runs through my work across sensing, computing, and communication, from ultra-low-power wireless systems ([Odin](#pub-odin), [Sisyphus](#pub-sisyphus)) to reliable computing under tight energy budgets ([Hades](#pub-hades)) and trustworthy tiny IoT ([PAuth](#pub-pauth)).
+**Keeping up with the growing demands of intelligent computing calls for deeper hardware-software co-design.** My research explores the natural connection between how hardware behaves and what intelligent workloads actually need. By working with the analog and approximate properties of hardware, we can build systems that are smaller, faster, and far more power-efficient. This perspective runs through my work across sensing, computing, and communication, from ultra-low-power wireless systems ([Odin](#pub-odin), [Sisyphus](#pub-sisyphus)) to reliable computing under tight energy budgets ([Hades](#pub-hades)) and trustworthy tiny IoT ([PAuth](#pub-pauth)).
 
 **Research Keywords**
 
