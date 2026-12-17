@@ -116,7 +116,7 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
 
 **Research Keywords**
 
-- **Current Focus**: near-sensor edge vision, near-memory LLM inference, 3D-stacked memory, hybrid analog-digital computing
+- **Current Focus**: 3D-stacked accelerator chip, systems for LLM serving
 - **Past & Ongoing**: ultra-low-power wireless systems, intermittent computing, LPWAN
 
 {% include_relative _includes/honors.md %} 
