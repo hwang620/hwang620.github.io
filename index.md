@@ -116,7 +116,7 @@ Welcome! I am **<font face="Georgia">Han Wang</font>**, a third-year Ph.D. stude
 
 **Research Keywords**
 
-- **Current Focus**: 3D-stacked accelerator chip, systems for LLM serving
+- **Current Focus**: chips and systems for on-device LLM serving
 - **Past & Ongoing**: ultra-low-power wireless systems, intermittent computing, LPWAN
 
 {% include_relative _includes/honors.md %} 
