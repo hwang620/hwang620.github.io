@@ -16,11 +16,11 @@ layout: homepage
 
   /* Follow the system theme while keeping the existing light palette. */
   html[data-theme="dark"] {
-    h2.section-header, h2.pub-header {
+    h2.section-header {
       color: #75c8f0;
     }
 
-    h2.section-header svg, h2.pub-header svg {
+    h2.section-header svg {
       stroke: #75c8f0;
     }
   }

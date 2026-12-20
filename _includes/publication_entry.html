@@ -2,7 +2,7 @@
 <span class="pub-venue" title="{{ link.conference | escape }}{% if link.year %}, {{ link.year }}{% endif %}">{{ venue }}{% unless venue contains "’" %}{% if link.year %} ’{{ link.year | append: "" | slice: -2, 2 }}{% endif %}{% endunless %}</span>
 <div class="pub-details">
   <div class="pub-title">
-    {% if link.pdf %}<a href="{{ link.pdf }}" target="_blank">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}
+    {% if include.number %}<span class="pub-number">[{{ include.number }}]</span>&nbsp;{% endif %}{% if link.pdf %}<a href="{{ link.pdf }}" target="_blank">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}
   </div>
   <div class="pub-authors">{{ link.authors }}</div>
   {% if link.conference contains "Under Major Revision" %}<em class="pub-note">Under Major Revision</em>{% endif %}

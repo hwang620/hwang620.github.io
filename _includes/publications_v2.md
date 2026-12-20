@@ -1,13 +1,4 @@
 <style>
-  .pub-header {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 24px 0 8px;
-    font-size: 24px;
-    color: #031b4e;
-  }
-
   .pub-tabs, .custom-bibliography {
     --ink: #132c49;
     --author: #364b60;
@@ -71,6 +62,7 @@
     text-wrap: pretty;
   }
   .pub-item + .pub-item { border-top: 1px solid var(--rule); }
+  .pub-number { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
   .pub-title { font-size: 17px; font-weight: 600; line-height: 1.45; }
   .pub-title, .pub-item .pub-title a { color: var(--ink); }
   .pub-venue {
@@ -136,7 +128,7 @@
   }
 </style>
 
-<h2 id="publications" class="pub-header">
+<h2 id="publications" class="section-header">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#21409a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
     <polyline points="14 2 14 8 20 8"></polyline>
@@ -175,7 +167,7 @@
   <ul class="custom-bibliography">
     {% for link in site.data.publications_all.main %}
     <li class="pub-item">
-      {% include publication_entry.html %}
+      {% include publication_entry.html number=forloop.index %}
     </li>
     {% endfor %}
   </ul>

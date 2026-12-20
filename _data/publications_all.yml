@@ -56,22 +56,6 @@ main:
       notes: CCF-B
       type: CONFERENCE
 
-    - title: "One is Enough: Bringing Trusted Computing to Low-end IoT Devices"
-      authors:  Chong Zhang, Lihu Zhou, Chuanhui Zhang, Xiao Zhang, Huaiyu Yang, Xiaojun Zhang, Yan Chen, and <strong>Han Wang* (Corresponding Author)</strong>
-      conference_short: TMC 
-      conference: IEEE Transactions on Mobile Computing (TMC), Under Major Revision
-      year: 2026
-      notes: CCF-A
-      type: JOURNAL
-
-    - title: "PABT: A Cost-Efficient Trustworthy Sensing Architecture with Physics-Augmented Spatiotemporal Inference for IoT Systems"
-      authors: Chong Zhang, Xin Shi, Xiaojun Zhang, Rang Zhou, Yufei Xiang, Yang Wang, and <strong>Han Wang</strong> 
-      conference_short: TC
-      conference: IEEE Transactions on Computers (TC), Under Major Revision 
-      year: 2026
-      notes: CCF-A
-      type: JOURNAL
-
     - title: "Baro2Talk: Reconstructing Spectrograms from Ear Canal Pressure for Voice-free Communication"
       authors: Luo Zhou, Shan Chang, <strong>Han Wang</strong>, Xianbo Wang, and Hongzi Zhu
       conference_short: INFOCOM '26
