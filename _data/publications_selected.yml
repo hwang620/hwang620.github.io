@@ -43,7 +43,7 @@ main:
       conference_short: TDSC
       conference: IEEE Transactions on Dependable and Secure Computing (TDSC)
       year: 2026
-      # pdf: ./assets/files/Hades_micro26.pdf
+      pdf: https://ieeexplore.ieee.org/document/11811939/
       #slides: ./assets/files/Sisyphus_slides.pdf
 #     bibtex: https://bib.yliu.me/MICCAI23.txt
     # image: ./assets/img/teaser_sisyphus.png
@@ -55,6 +55,7 @@ main:
       conference_short: ToN
       conference: IEEE Transactions on Networking (ToN)
       year: 2025
+      pdf: https://ieeexplore.ieee.org/document/11314789/
       notes: CCF-A
       type: JOURNAL
 
