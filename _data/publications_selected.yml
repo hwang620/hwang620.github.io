@@ -44,6 +44,7 @@ main:
       conference: IEEE Transactions on Dependable and Secure Computing (TDSC)
       year: 2026
       pdf: https://ieeexplore.ieee.org/document/11811939/
+      artifact: https://github.com/hwang620/PAuth
       #slides: ./assets/files/Sisyphus_slides.pdf
 #     bibtex: https://bib.yliu.me/MICCAI23.txt
     # image: ./assets/img/teaser_sisyphus.png
