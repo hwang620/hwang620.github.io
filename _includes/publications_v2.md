@@ -182,28 +182,59 @@
 
   /* 底部链接区 */
   .pub-links {
-    margin-top: 8px;
+    --button-bg: #dceafa;
+    --button-text: #20466e;
+    --button-hover: #2b4c6f;
+    --button-hover-text: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
   }
 
   .pub-links a {
-    font-size: 13.5px;
-    color: #3b5a7a; 
-    margin-right: 14px;
+    padding: 6px 12px;
+    border-radius: 7px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    font: 600 13px/1.4 system-ui, sans-serif;
     text-decoration: none;
-    font-weight: 600;
-    position: relative;
+    transition: background-color .15s, color .15s;
   }
 
-  .pub-links a:hover {
-    text-decoration: underline;
+  .pub-links a:hover, .pub-links a:focus-visible {
+    background: var(--button-hover);
+    color: var(--button-hover-text);
+    text-decoration: none;
   }
+
+  .pub-links a:focus-visible {
+    outline: 2px solid var(--button-text);
+    outline-offset: 2px;
+  }
+
+  .pub-note { font-size: 13px; color: #526881; }
+
+  @media (max-width: 540px) {
+    .pub-item { flex-direction: column; gap: 10px; }
+    .pub-badge-col { flex-basis: auto; }
+    .pub-content-col { padding-left: 0; }
+    .pub-links a { padding: 8px 10px; }
+  }
+
   /* Keep publication details readable on the dark background. */
   html[data-theme="dark"] {
     .pub-title, .pub-title a { color: #e8edf5; }
     .pub-title a:hover { color: #75c8f0; }
     .pub-authors { color: #c6d1df; }
     .pub-venue-full { color: #b5c5d8; }
-    .pub-links a { color: #75c8f0; }
+    .pub-links {
+      --button-bg: #304f70;
+      --button-text: #e2f4ff;
+      --button-hover: #91d3f5;
+      --button-hover-text: #14283e;
+    }
+    .pub-note { color: #b5c5d8; }
     .pub-keyword-badge { color: #c6d1df; }
     .pub-award { color: #ff9999; }
     .pub-award svg { stroke: #ff9999; }
@@ -284,18 +315,7 @@
           {% for tag in link.tags %}<span class="pub-keyword-badge">{{ tag }}</span>{% endfor %}
         </div>
         
-        <div class="pub-links">
-          {% if link.pdf %} <a href="{{ link.pdf }}" target="_blank">[Paper]</a> {% endif %}
-          {% if link.doi %} <a href="{{ link.doi }}" target="_blank">[DOI]</a> {% endif %}
-          {% if link.dataset %} <a href="{{ link.dataset }}" target="_blank">[Dataset]</a> {% endif %}
-          {% if link.hardware %} <a href="{{ link.hardware }}" target="_blank">[Hardware]</a> {% endif %}
-          {% if link.slides %} <a href="{{ link.slides }}" target="_blank">[Slides]</a> {% endif %}
-          {% if link.video %} <a href="{{ link.video }}" target="_blank">[Video]</a> {% endif %}
-          {% if link.code %} <a href="{{ link.code }}" target="_blank">[Code]</a> {% endif %}
-          {% if link.page %} <a href="{{ link.page }}" target="_blank">[Project Page]</a> {% endif %}
-          {% if link.bibtex %} <a href="{{ link.bibtex }}" target="_blank">[BibTex]</a> {% endif %}
-          {% if link.others %} <span style="font-size: 13px; color: #64748b;">{{ link.others }}</span> {% endif %}
-        </div>
+        {% include publication_links.html %}
       </div>
     </li>
     {% endfor %}
@@ -351,18 +371,7 @@
           {% for tag in link.tags %}<span class="pub-keyword-badge">{{ tag }}</span>{% endfor %}
         </div>
         
-        <div class="pub-links">
-          {% if link.pdf %} <a href="{{ link.pdf }}" target="_blank">[Paper]</a> {% endif %}
-          {% if link.doi %} <a href="{{ link.doi }}" target="_blank">[DOI]</a> {% endif %}
-          {% if link.dataset %} <a href="{{ link.dataset }}" target="_blank">[Dataset]</a> {% endif %}
-          {% if link.hardware %} <a href="{{ link.hardware }}" target="_blank">[Hardware]</a> {% endif %}
-          {% if link.slides %} <a href="{{ link.slides }}" target="_blank">[Slides]</a> {% endif %}
-          {% if link.video %} <a href="{{ link.video }}" target="_blank">[Video]</a> {% endif %}
-          {% if link.code %} <a href="{{ link.code }}" target="_blank">[Code]</a> {% endif %}
-          {% if link.page %} <a href="{{ link.page }}" target="_blank">[Project Page]</a> {% endif %}
-          {% if link.bibtex %} <a href="{{ link.bibtex }}" target="_blank">[BibTex]</a> {% endif %}
-          {% if link.others %} <span style="font-size: 13px; color: #64748b;">{{ link.others }}</span> {% endif %}
-        </div>
+        {% include publication_links.html %}
       </div>
     </li>
     {% endfor %}
