@@ -40,7 +40,7 @@ main:
       conference: The 59th IEEE/ACM International Symposium on Microarchitecture
       year: 2026
       pdf: ./assets/files/Hades_micro26.pdf
-      artifact: https://github.com/hwang620/hades-gf180
+      artifact: https://github.com/hwang620/Hades
       #slides: ./assets/files/Sisyphus_slides.pdf
 #     bibtex: https://bib.yliu.me/MICCAI23.txt
     # image: ./assets/img/teaser_sisyphus.png
@@ -110,7 +110,7 @@ main:
       conference: The 30th Annual International Conference on Mobile Computing and Networking
       year: 2024
       pdf: ./assets/files/Sisyphus_mobicom24.pdf
-      artifact: https://github.com/hwang620/Sisyphus-artifact
+      artifact: https://github.com/hwang620/Sisyphus
       slides: ./assets/files/Sisyphus_slides.pdf
       notes: CCF-A
       type: CONFERENCE
