@@ -9,4 +9,6 @@
   {% if link.page %} <a href="{{ link.page }}" target="_blank">Project Page</a> {% endif %}
   {% if link.bibtex %} <a href="{{ link.bibtex }}" target="_blank">BibTex</a> {% endif %}
   {% if link.others %} <span class="pub-note">{{ link.others }}</span> {% endif %}
+  {% assign kind = link.type | default: "Conference" | downcase %}
+  <span class="pub-classification {{ kind }}">{{ kind | capitalize }}{% if link.notes %}<span class="pub-ccf {{ link.notes | downcase }}">{{ link.notes | replace: "-", " " }}</span>{% endif %}</span>
 </div>
