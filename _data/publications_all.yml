@@ -52,6 +52,7 @@ main:
       conference_short: SenSys '26
       conference: ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems
       year: 2026
+      paper_url: https://dl.acm.org/doi/10.1145/3774906.3800478
       notes: CCF-B
       type: CONFERENCE
 
@@ -76,6 +77,7 @@ main:
       conference_short: INFOCOM '26
       conference: IEEE International Conference on Computer Communications
       year: 2026
+      paper_url: https://ieeexplore.ieee.org/document/11571732/
       notes: CCF-A
       type: CONFERENCE
 
@@ -93,6 +95,7 @@ main:
       conference_short: MobiSys '25
       conference: The 23rd ACM International Conference on Mobile Systems, Applications, and Services
       year: 2025
+      paper_url: https://dl.acm.org/doi/10.1145/3711875.3729126
       pdf: ./assets/files/LEGO+_mobisys25.pdf
       notes: CCF-B
       type: CONFERENCE
@@ -102,6 +105,7 @@ main:
       conference_short: ICC '25
       conference: IEEE International Conference on Communications
       year: 2025
+      paper_url: https://ieeexplore.ieee.org/document/11161546/
       notes: CCF-C
       type: CONFERENCE
 
@@ -110,6 +114,7 @@ main:
       conference_short: MobiCom '24
       conference: The 30th Annual International Conference on Mobile Computing and Networking
       year: 2024
+      paper_url: https://dl.acm.org/doi/10.1145/3636534.3690686
       pdf: ./assets/files/Sisyphus_mobicom24.pdf
       artifact: https://github.com/hwang620/Sisyphus
       slides: ./assets/files/Sisyphus_slides.pdf
@@ -121,6 +126,7 @@ main:
       conference_short: TMC
       conference: IEEE Transactions on Mobile Computing (TMC)
       year: 2025
+      paper_url: https://ieeexplore.ieee.org/document/10990194/
       notes: CCF-A
       type: JOURNAL
 
@@ -129,6 +135,7 @@ main:
       conference_short: SenSys '24
       conference: The 22nd ACM Conference on Embedded Networked Sensor Systems
       year: 2024
+      paper_url: https://dl.acm.org/doi/10.1145/3666025.3699333
       pdf: ./assets/files/RFBUS_sensys24.pdf
       slides: ./assets/files/RFBUS_slides.pdf
       notes: CCF-B
@@ -142,5 +149,6 @@ main:
       conference_short: TMC
       conference: IEEE Transactions on Mobile Computing (TMC)
       year: 2021
+      paper_url: https://ieeexplore.ieee.org/document/9525195/
       notes: CCF-A
       type: JOURNAL

@@ -1,5 +1,6 @@
 <div class="pub-links">
-  {% if link.pdf %} <a href="{{ link.pdf }}" target="_blank">Paper</a> {% endif %}
+  {% assign paper_url = link.paper_url | default: link.pdf %}
+  {% if paper_url %} <a href="{{ paper_url }}" target="_blank">Paper</a> {% endif %}
   {% if link.doi %} <a href="{{ link.doi }}" target="_blank">DOI</a> {% endif %}
   {% if link.dataset %} <a href="{{ link.dataset }}" target="_blank">Dataset</a> {% endif %}
   {% if link.hardware %} <a href="{{ link.hardware }}" target="_blank">Hardware</a> {% endif %}
