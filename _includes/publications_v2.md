@@ -101,12 +101,25 @@
   }
   .pub-links > * { margin-top: 6px; }
   .pub-item .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
     color: var(--link);
     font: 600 12px/1.55 system-ui, sans-serif;
     border: 1px solid var(--conf);
     border-radius: 3px;
     padding: 1px 6px;
     text-decoration: none;
+  }
+  .pub-links a svg {
+    width: 11px;
+    height: 11px;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
   .pub-item .pub-links a:hover { border-color: currentColor; }
   .pub-item .pub-links a:hover, .pub-item .pub-title a:hover {

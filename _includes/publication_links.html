@@ -1,12 +1,24 @@
 <div class="pub-links">
   {% assign paper_url = link.paper_url | default: link.pdf %}
-  {% if paper_url %} <a href="{{ paper_url }}" target="_blank">Paper</a> {% endif %}
+  {% if paper_url %}
+    <a href="{{ paper_url }}" target="_blank">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 1.5h6l4 4v9H3zM9 1.5v4h4M5.5 8.5h5M5.5 11h4"/></svg>Paper
+    </a>
+  {% endif %}
   {% if link.doi %} <a href="{{ link.doi }}" target="_blank">DOI</a> {% endif %}
   {% if link.dataset %} <a href="{{ link.dataset }}" target="_blank">Dataset</a> {% endif %}
   {% if link.hardware %} <a href="{{ link.hardware }}" target="_blank">Hardware</a> {% endif %}
-  {% if link.slides %} <a href="{{ link.slides }}" target="_blank">Slides</a> {% endif %}
+  {% if link.slides %}
+    <a href="{{ link.slides }}" target="_blank">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 2h14M2 2v8.5h12V2M8 10.5V14M5.5 14h5M5 5h6M5 7.5h3"/></svg>Slides
+    </a>
+  {% endif %}
   {% if link.video %} <a href="{{ link.video }}" target="_blank">Video</a> {% endif %}
-  {% if link.artifact %} <a href="{{ link.artifact }}" target="_blank">Artifact</a> {% endif %}
+  {% if link.artifact %}
+    <a href="{{ link.artifact }}" target="_blank">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4.5 4.5 1 8l3.5 3.5M11.5 4.5 15 8l-3.5 3.5M9.5 2l-3 12"/></svg>Artifact
+    </a>
+  {% endif %}
   {% if link.page %} <a href="{{ link.page }}" target="_blank">Project Page</a> {% endif %}
   {% if link.bibtex %} <a href="{{ link.bibtex }}" target="_blank">BibTex</a> {% endif %}
   {% if link.others %} <span class="pub-note">{{ link.others }}</span> {% endif %}
