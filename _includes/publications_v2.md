@@ -192,7 +192,7 @@
     gap: 7px;
   }
 
-  .pub-links a {
+  .pub-item .pub-links a {
     padding: 6px 12px;
     border-radius: 7px;
     background: var(--button-bg);
@@ -202,13 +202,13 @@
     transition: background-color .15s, color .15s;
   }
 
-  .pub-links a:hover, .pub-links a:focus-visible {
+  .pub-item .pub-links a:hover, .pub-item .pub-links a:focus-visible {
     background: var(--button-hover);
     color: var(--button-hover-text);
     text-decoration: none;
   }
 
-  .pub-links a:focus-visible {
+  .pub-item .pub-links a:focus-visible {
     outline: 2px solid var(--button-text);
     outline-offset: 2px;
   }
@@ -219,7 +219,7 @@
     .pub-item { flex-direction: column; gap: 10px; }
     .pub-badge-col { flex-basis: auto; }
     .pub-content-col { padding-left: 0; }
-    .pub-links a { padding: 8px 10px; }
+    .pub-item .pub-links a { padding: 8px 10px; }
   }
 
   /* Keep publication details readable on the dark background. */
