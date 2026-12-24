@@ -1,146 +1,3 @@
-<style>
-  .pub-tabs, .custom-bibliography {
-    --ink: #132c49;
-    --author: #364b60;
-    --muted: #54677a;
-    --venue: #873e38;
-    --venue-bg: #a34141;
-    --conf: #3e678f;
-    --journal: #357057;
-    --rank-a: #906217;
-    --rank-b: #a44f32;
-    --rank-c: #79577c;
-    --link: #175b92;
-    --rule: #dbe2e9;
-  }
-
-  html[data-theme="dark"] :is(.pub-tabs, .custom-bibliography) {
-    --ink: #eef3fa;
-    --author: #cbd5e1;
-    --muted: #adbdcf;
-    --venue: #efb3a8;
-    --venue-bg: #a34141;
-    --conf: #98c3ed;
-    --journal: #8cd7ae;
-    --rank-a: #efbf61;
-    --rank-b: #f5a78a;
-    --rank-c: #d5acdb;
-    --link: #89d1f8;
-    --rule: #404754;
-  }
-
-  .pub-tabs {
-    display: flex;
-    gap: 24px;
-    border-bottom: 1px solid var(--rule);
-  }
-
-  .pub-tab-btn {
-    padding: 6px 0 9px;
-    margin-bottom: -1px;
-    border: 0;
-    border-bottom: 2px solid transparent;
-    background: transparent;
-    color: var(--muted);
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
-    line-height: 1.5;
-    font-weight: 600;
-    cursor: pointer;
-  }
-
-  .pub-tab-btn.active { color: var(--ink); border-color: currentColor; }
-  .pub-tab-btn:hover { color: var(--link); }
-  .pub-tab-content:not(.active) { display: none; }
-  .custom-bibliography { list-style: none; margin: 0; padding: 6px 0 0; }
-  .pub-item {
-    display: grid;
-    grid-template-columns: 108px minmax(0, 1fr);
-    align-items: start;
-    gap: 16px;
-    padding: 15px 0;
-    text-wrap: pretty;
-  }
-  .pub-item + .pub-item { border-top: 1px solid var(--rule); }
-  .pub-number { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
-  .pub-title { font-size: 17px; font-weight: 600; line-height: 1.45; }
-  .pub-title, .pub-item .pub-title a { color: var(--ink); }
-  .pub-venue {
-    background: var(--venue-bg);
-    color: #fff;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.4;
-    text-align: center;
-    white-space: nowrap;
-    padding: 3px 6px;
-    border-radius: 4px;
-  }
-  .pub-classification {
-    margin-left: auto;
-    white-space: nowrap;
-    color: var(--conf);
-    font-size: 14px;
-    font-weight: 600;
-  }
-  .pub-classification.journal { color: var(--journal); }
-  .pub-ccf { margin-left: 8px; padding-left: 8px; border-left: 1px solid var(--rule); }
-  .ccf-a { color: var(--rank-a); }
-  .ccf-b { color: var(--rank-b); }
-  .ccf-c { color: var(--rank-c); }
-  .pub-note { color: var(--muted); font-size: 14px; font-weight: 500; }
-  .pub-authors { margin-top: 3px; color: var(--author); font-size: 15px; line-height: 1.55; }
-  .pub-award { display: flex; align-items: center; gap: 6px; color: var(--venue); margin-top: 5px; font-weight: 600; }
-  .pub-award svg { stroke: currentColor; }
-
-  .pub-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    column-gap: 6px;
-  }
-  .pub-links > * { margin-top: 6px; }
-  .pub-item .pub-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    color: var(--link);
-    font: 600 12px/1.55 system-ui, sans-serif;
-    border: 1px solid var(--conf);
-    border-radius: 3px;
-    padding: 1px 6px;
-    text-decoration: none;
-  }
-  .pub-links a svg {
-    width: 11px;
-    height: 11px;
-    flex: none;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-  .pub-item .pub-links a:hover { border-color: currentColor; }
-  .pub-item .pub-links a:hover, .pub-item .pub-title a:hover {
-    color: var(--link);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .pub-tab-btn:focus-visible, .pub-item a:focus-visible {
-    outline: 2px solid var(--link);
-    outline-offset: 3px;
-  }
-  @media (max-width: 600px) {
-    .pub-item { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-    .pub-venue { justify-self: start; padding: 2px 10px; font-size: 14px; }
-    .pub-classification { font-size: 13px; }
-    .pub-tabs { gap: 18px; }
-    .pub-tab-btn { font-size: 14px; }
-    .pub-item .pub-links a { padding: 4px 8px; }
-  }
-</style>
-
 <h2 id="publications" class="section-header">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#21409a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -198,19 +55,18 @@ function switchPubTab(evt, tabId) {
   });
 }
 (function () {
-  function showSelectedPaper(hash) {
-    if (!/^#pub-(odin|hades|sisyphus|pauth|uman)$/.test(hash)) return;
-    var button = document.querySelector('.pub-tab-btn');
-    switchPubTab({ currentTarget: button }, 'tab-selected');
+  function revealPaper() {
+    if (!location.hash.startsWith('#pub-')) return;
+    var paper = document.getElementById(location.hash.slice(1));
+    if (!paper || !paper.matches('#tab-selected .pub-item')) return;
+    switchPubTab({ currentTarget: document.querySelector('.pub-tab-btn') }, 'tab-selected');
+    paper.scrollIntoView();
   }
+  window.addEventListener('hashchange', revealPaper);
   document.addEventListener('click', function (event) {
     var link = event.target.closest('a[href^="#pub-"]');
-    if (link) showSelectedPaper(link.getAttribute('href'));
+    if (link && link.hash === location.hash) revealPaper();
   });
-  if (location.hash) {
-    showSelectedPaper(location.hash);
-    var paper = document.getElementById(location.hash.slice(1));
-    if (paper) paper.scrollIntoView();
-  }
+  revealPaper();
 })();
 </script>

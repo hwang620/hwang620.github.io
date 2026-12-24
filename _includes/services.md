@@ -1,15 +1,4 @@
-<style>
-  .service-subheading {
-    margin: 10px 0px 8px;
-    color: #1f2937;
-    font-weight: 600;
-  }
-
-  html[data-theme="dark"] {
-    h4.service-subheading { color: #c6d1df; }
-  }
-</style>
-<h2 class="section-header">
+<h2 class="section-header" id="services">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#21409a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
     <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>

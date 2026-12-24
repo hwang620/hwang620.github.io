@@ -12,7 +12,6 @@
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
       })();
     </script>
-    <style>html[data-theme="light"] { color-scheme: light; } html[data-theme="dark"] { color-scheme: dark; } html[data-theme="light"] body { background-color: #fff; color: #595959; }</style>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ site.description }}">
@@ -35,105 +34,59 @@
     {% else %}
     <link rel="stylesheet" href="./assets/css/font.css?v=2">
     {% endif %}
-    {% if site.auto_dark_mode %}
-    <link rel="stylesheet" href="./assets/css/style.css?v=4">
-    <link rel="stylesheet" href="./assets/css/publications.css?v=2">
-    {% else %}
-    <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
-    <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
-    {% endif %}
-
-    <style>
-      header .image.avatar { border-radius: 0; }
-      header .image.avatar img {
-        display: block;
-        width: 232px;
-        height: auto;
-        max-width: 100%;
-        padding: 0;
-        border-radius: 12px;
-      }
-      @media screen and (max-width: 480px) {
-        header .image.avatar img { width: 140px; height: auto; }
-      }
-    </style>
+    <link rel="stylesheet" href="./assets/css/home.css">
   </head>
   <body>
-    <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false"></button>
-    <div class="wrapper">
-      <header>
-        
-        {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
-        {% endif %}
-
-        <h1>{{ site.title }}</h1>
-
-        {% if site.position %}
-        <position style="font-size:1.10rem;">{{ site.position }}</position>
-        <br>
-        {% endif %}
-        {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
-        <br>
-        {% endif %}
-        {% if site.email %}
-        <email>{{ site.email }}</email>
-        {% endif %}
-
-        <br>
-        <br>
-        <div class="social-icons">
-        {% if site.google_scholar %}
-        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
-          <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
-        </a>  
-        {% endif %}
-
-        {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
-          <i class="ai ai-cv" style="font-size:1.3rem;"></i>
-        </a>
-        {% endif %}
-
-        {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
-        </a>
-        {% endif %}
-
-        {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        {% endif %}
-
-        {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
-          <i class="fab fa-x-twitter"></i>
-        </a>
-        {% endif %}
+    <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+    <header class="mast">
+      <nav aria-label="Main navigation">
+        <a class="wordmark" href="#about">{{ site.title | split: " (" | first }}</a>
+        <div class="sections">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#research">Research</a>
+          <a href="#honors">Honors</a>
+          <a href="#publications">Publications</a>
+          <a href="#services">Services</a>
         </div>
-        <br>
-
-      </header>
-      <section>
-
-      {{ content }}
-
-      <br>
-
-      {% if site.enable_footnote %}
-      <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
-      {% endif %}
-
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+            <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+    {% assign parts = content | split: '<!--profile-end-->' %}
+    <main>
+      <section id="about" aria-label="About Me">
+        <div class="intro">
+          <h1>{{ site.title }}</h1>
+          <div class="role">{{ site.position }} · {{ site.affiliation }}</div>
+          {{ parts.first }}
+          <div class="contacts">
+            <div class="contact-actions">
+              <span class="email"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>{{ site.email }}</span>
+              {% if site.cv_link %}
+              <a class="cv" href="{{ site.cv_link }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v5h5M9 12h6m-6 4h6"/></svg>CV</a>
+              {% endif %}
+            </div>
+            {% if site.google_scholar %}<a href="{{ site.google_scholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Scholar</a>{% endif %}
+            {% if site.github_link %}<a href="{{ site.github_link }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>{% endif %}
+            {% if site.linkedin %}<a href="{{ site.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>{% endif %}
+            {% if site.twitter %}<a href="{{ site.twitter }}">X</a>{% endif %}
+          </div>
+        </div>
+        {% if site.avatar %}<img class="portrait" src="{{ site.avatar }}" alt="{{ site.title }}">{% endif %}
       </section>
-      <footer>
-        
-      </footer>
-    </div>
+      {{ parts[1] }}
+    </main>
+    {% if site.enable_footnote %}
+    <footer>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</footer>
+    {% endif %}
     <script src="{{ "/assets/js/theme-toggle.js" | relative_url }}?v=3"></script>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+    <script src="./assets/js/sections.js" defer></script>
     {% if site.google_analytics %}
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
