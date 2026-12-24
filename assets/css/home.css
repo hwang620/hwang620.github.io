@@ -9,6 +9,9 @@
   --soft: #e5edff;
   --line: #254f8626;
   --surface: #ffffffbf;
+  --glass: linear-gradient(120deg, #ffffffad, #ffffff54 55%, #dceaff4a);
+  --glass-edge: #ffffffdb;
+  --glass-shadow: #294e890e;
   --venue: #963b45;
   --award: #855708;
   --blue: #a5caff91;
@@ -28,6 +31,9 @@ html[data-theme="dark"] {
   --soft: #779fff23;
   --line: #a6c5ff2b;
   --surface: #152238c7;
+  --glass: linear-gradient(120deg, #30436382, #192b486b 55%, #1c2b4d80);
+  --glass-edge: #ffffff1c;
+  --glass-shadow: #00000026;
   --venue: #ffb2a5;
   --award: #ffd18a;
   --blue: #184cb080;
@@ -159,6 +165,21 @@ h1 { font-size: clamp(36px,4vw,52px); line-height: 1.1; letter-spacing: -.035em;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
+  box-shadow: inset 0 1px 0 var(--glass-edge), 0 6px 20px var(--glass-shadow);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .pub-item {
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    backdrop-filter: blur(18px) saturate(140%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .pub-item {
+    background: var(--page);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 .pub-item:target { border-color: var(--accent); }
 .pub-venue { text-align: center; background: var(--venue); color: white; border-radius: 5px; white-space: nowrap; font-weight: 600; font-size: 16px; padding: 2px 5px; }
